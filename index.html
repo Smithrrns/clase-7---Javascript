@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="#">
+    <meta name="author" content="Smithrrns Concert Diaries">
+    <script defer src="./js/script.js"></script>
+    <title>Tienda de música</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="./index.html">
+                    <img class="logoSupercut" src="./img/logoSupercut_black.png" alt="Logo Supercut">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Vinilos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Cd's</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="vinilos">
+            <h2>Vinilos</h2>
+
+            <div class="productos">
+
+                <article class="card">
+                    <img src="./img/virginVinyl.png" alt="Vinilo Virgin de Lorde">
+                    <h3>Virgin</h3>
+                    <p>Lorde</p>
+                    <span>$29.990</span>
+                </article>
+
+                <article class="card">
+                    <img src="./img/meltNotforradio.webp" alt="Vinilo Melt de Not for radio">
+                    <h3>Melt</h3>
+                    <p>Not For Radio</p>
+                    <span>$24.990</span>
+                </article>
+
+                <article class="card">
+                    <img src="./img/charmClairo.jpeg" alt="Vinilo Charm de Clairo">
+                    <h3>Charm</h3>
+                    <p>Clairo</p>
+                    <span>$31.990</span>
+                </article>
+                <article class="card">
+                    <img src="./img/lostWeekend.png" alt="Vinilo Lost Weekend de Phoebe Bridgers">
+                    <h3>Lost Weekend</h3>
+                    <p>Phoebe Bridgers</p>
+                    <span>$29.990</span>
+                </article>
+
+
+            </div>
+        </section>
+
+        <section id="cds">
+            <h2>CDs</h2>
+
+            <div class="productos">
+
+                <article class="card">
+                    <img src="./img/addison-Photoroom.png" alt="CD">
+                    <h3>Addison</h3>
+                    <p>Addison Rae</p>
+                    <span>$14.990</span>
+                </article>
+
+                <article class="card">
+                    <img src="./img/cdHickey.webp" alt="CD">
+                    <h3>Hickey (signed)
+                    </h3>
+                    <p>Royel Otis</p>
+                    <span>$13.990</span>
+                </article>
+
+                <article class="card">
+                    <img src="./img/cdEdaabp.webp" alt="CD">
+                    <h3>EDAABP</h3>
+                    <p>Hayley Williams</p>
+                    <span>$16.990</span>
+                </article>
+
+                <article class="card">
+                    <img src="./img/girlsoinlove-cd.png" alt="CD">
+                    <h3>You seem pretty sad for a girl so in love</h3>
+                    <p>Olivia Rodrigo</p>
+                    <span>$16.990</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="catalogo-interactivo">
+            <h2>Catálogo</h2>
+            <p class="subtitulo-simulador">Agregar nuevo producto de la tienda aquí</p>
+
+            <div id="mensaje-feedback" class="mensaje-feedback"></div>
+
+            <form id="form-producto" class="form-producto">
+                <input type="text" id="input-nombre" placeholder="Nombre del álbum" required>
+                <input type="text" id="input-artista" placeholder="Artista" required>
+                <input type="number" id="input-precio" placeholder="Precio" min="1" required>
+                <select id="input-tipo">
+                    <option value="Vinilo">Vinilo</option>
+                    <option value="CD">CD</option>
+                </select>
+                <button type="submit" id="btn-agregar">+ Agregar</button>
+            </form>
+
+           
+
+            <div id="contenedor-items" class="contenedor-items"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Supercut Records</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
